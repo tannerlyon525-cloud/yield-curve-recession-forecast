@@ -1,0 +1,12 @@
+model,n_months,n_positive,auc,brier,brier_skill_vs_climatology,log_loss,variant
+Probit: 10y-3m spread (NY Fed-style),395,43,0.8640327695560254,0.11963717484845245,-0.12254241907463626,0.4206146166114314,"Baseline definition (any recession in t+1..t+12, embargo 12m)"
+Probit: spread + credit + Sahm + EBP,395,43,0.8356236786469344,0.13447606843209087,-0.2617741212681124,0.5294712743638097,"Baseline definition (any recession in t+1..t+12, embargo 12m)"
+Climatology (training base rate),395,43,,0.10657697456731739,0.0,0.3774485045509972,"Baseline definition (any recession in t+1..t+12, embargo 12m)"
+Probit: 10y-3m spread (NY Fed-style),395,43,0.8664112050739958,0.12502939389018208,-0.17723183803467424,0.4675850711854854,Embargo 24m (assume NBER dating lag of two years)
+Probit: spread + credit + Sahm + EBP,395,43,0.8545190274841438,0.1306863184863113,-0.23049540696610515,0.5429650028640752,Embargo 24m (assume NBER dating lag of two years)
+Climatology (training base rate),395,43,,0.10620626273488491,0.0,0.37608975147534957,Embargo 24m (assume NBER dating lag of two years)
+Probit: 10y-3m spread (NY Fed-style),431,31,0.7466129032258064,0.08140718301632811,-0.09156601426493904,0.27924858709153655,"NY Fed target: recession exactly at t+12, all months"
+Probit: spread + credit + Sahm + EBP,431,31,0.730241935483871,0.0776917556568105,-0.0417468940859973,0.2706296424801961,"NY Fed target: recession exactly at t+12, all months"
+Climatology (training base rate),431,31,,0.07457834153177419,0.0,0.2931001516686198,"NY Fed target: recession exactly at t+12, all months"
+"Probit: 10y-3m spread, trained from 1953",492,60,0.8889660493827161,0.10270767724914132,0.15148533846610812,0.34076881972656836,"Long sample: spread-only probit trained from 1953, scored from 1970"
+Climatology (training base rate),492,60,,0.12104408079817122,0.0,0.41121844096731996,"Long sample: spread-only probit trained from 1953, scored from 1970"

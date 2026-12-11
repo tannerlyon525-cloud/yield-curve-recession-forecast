@@ -1,0 +1,7 @@
+model,cal_intercept,cal_slope
+Probit: 10y-3m spread (NY Fed-style),-1.4404601648081088,0.36714521846170073
+Probit: 10y-2y spread,-1.0030733946030859,0.3836578223143808
+Probit: spread + credit + Sahm + EBP,-1.4508690145309233,0.23835715857403916
+Logit: spread + credit + Sahm + EBP,-1.480296484640656,0.2583082474686495
+Random forest: spread + credit + Sahm + EBP,-1.3185712568661159,0.5343624698303236
+Gradient boosting: spread + credit + Sahm + EBP,-1.5763034843705201,0.26159693084530883

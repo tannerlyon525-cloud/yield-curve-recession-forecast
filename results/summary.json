@@ -1,0 +1,82 @@
+{
+  "data": {
+    "daily_as_of": "2026-12-08",
+    "last_complete_month": "2026-11-01",
+    "usrec_last_month": "2026-11-01",
+    "unrate_last_month": "2026-11-01",
+    "ebp_last_month": "2026-10-01",
+    "splice_10y3m_overlap_n": 539,
+    "splice_10y3m_overlap_mean_abs_diff_pp": 0.11710080909645093,
+    "splice_10y3m_overlap_corr": 0.9955921230379282,
+    "splice_credit_overlap_n": 491,
+    "splice_credit_overlap_mean_abs_diff_pp": 0.003283252344714709,
+    "sahm_vs_fred_n": 803,
+    "sahm_vs_fred_max_abs_diff_pp": 0.36666666666666714,
+    "sahm_vs_fred_mean_abs_diff_pp": 0.04840597758405976,
+    "unrate_missing_months": [
+      "2025-10-01"
+    ],
+    "fetched_at": "2026-12-08T22:36:25-08:00"
+  },
+  "coef_meta": {
+    "Probit: 10y-3m spread (NY Fed-style)": {
+      "n": 560,
+      "pseudo_r2": 0.33988342723854836,
+      "train_start": "1973-02-01",
+      "train_end": "2025-11-01",
+      "n_positive": 82
+    },
+    "Probit: 10y-2y spread": {
+      "n": 536,
+      "pseudo_r2": 0.3168372352221682,
+      "train_start": "1976-06-01",
+      "train_end": "2025-11-01",
+      "n_positive": 72
+    },
+    "Probit: spread + credit + Sahm + EBP": {
+      "n": 560,
+      "pseudo_r2": 0.39927637660922655,
+      "train_start": "1973-02-01",
+      "train_end": "2025-11-01",
+      "n_positive": 82
+    }
+  },
+  "episode_2022": {
+    "first_inverted_month": "2022-11-01",
+    "last_inverted_month_in_run": "2024-11-01",
+    "n_inverted_months_in_run": 25,
+    "n_inverted_months_since_2022_all": 30,
+    "deepest_monthly_spread_pp": -1.7345454545454546,
+    "deepest_monthly_spread_month": "2023-05-01",
+    "first_inverted_trading_day": "2022-10-18",
+    "deepest_daily_spread_pp": -1.89,
+    "deepest_daily_date": "2023-05-04",
+    "peak_prob_primary": 0.9988290782440877,
+    "peak_prob_month": "2023-05-01",
+    "months_prob_above_50": 26,
+    "months_prob_above_90": 16,
+    "first_month_prob_above_50": "2022-10-01",
+    "last_month_prob_above_50": "2024-11-01",
+    "months_since_first_inversion_to_asof": 48,
+    "max_sahm_since_2022": 0.566666666666666,
+    "max_sahm_month": "2024-09-01",
+    "max_credit_spread_since_2022": 2.3175,
+    "max_credit_spread_month": "2022-07-01",
+    "max_ebp_since_2022": 0.2579181070990342,
+    "max_ebp_month": "2023-11-01",
+    "max_unrate_note": "see UNRATE",
+    "recession_starts_since_2021": []
+  },
+  "latest_daily_t10y3m": {
+    "date": "2026-12-08",
+    "value": 0.64
+  },
+  "latest_daily_t10y2y": {
+    "date": "2026-12-08",
+    "value": 0.18
+  },
+  "oos_first_origin": "1990-01-01",
+  "oos_last_labelled_origin": "2025-11-01",
+  "n_oos_months": 395,
+  "n_oos_positive_months": 43
+}

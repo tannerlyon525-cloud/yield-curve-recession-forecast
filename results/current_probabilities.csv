@@ -1,0 +1,8 @@
+origin_month,model,prob,n_train
+2026-11-01,Probit: 10y-3m spread (NY Fed-style),0.16043131084783518,560
+2026-11-01,Probit: 10y-2y spread,0.15887763494668217,536
+2026-11-01,Probit: spread + credit + Sahm + EBP,0.1283063485083462,560
+2026-11-01,Logit: spread + credit + Sahm + EBP,0.12601362229979574,560
+2026-11-01,Random forest: spread + credit + Sahm + EBP,0.07978235546314336,560
+2026-11-01,Gradient boosting: spread + credit + Sahm + EBP,0.07893528853306334,560
+2026-11-01,Climatology (training base rate),0.14642857142857144,560

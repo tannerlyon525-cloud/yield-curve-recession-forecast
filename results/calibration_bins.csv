@@ -1,0 +1,31 @@
+bin,mean_pred,obs_freq,n,model
+0,4.5374214426954196e-05,0.0,79,Probit: 10y-3m spread (NY Fed-style)
+1,0.0030131135431050453,0.0,79,Probit: 10y-3m spread (NY Fed-style)
+2,0.04934345754263289,0.012658227848101266,79,Probit: 10y-3m spread (NY Fed-style)
+3,0.2874562607759814,0.189873417721519,79,Probit: 10y-3m spread (NY Fed-style)
+4,0.7123867545407649,0.34177215189873417,79,Probit: 10y-3m spread (NY Fed-style)
+0,5.034884491992694e-07,0.0,79,Probit: 10y-2y spread
+1,0.0006715678826821948,0.012658227848101266,79,Probit: 10y-2y spread
+2,0.03674608199838944,0.10126582278481013,79,Probit: 10y-2y spread
+3,0.15848006713738597,0.17721518987341772,79,Probit: 10y-2y spread
+4,0.4674096852012343,0.25316455696202533,79,Probit: 10y-2y spread
+0,9.659310245478777e-07,0.0,79,Probit: spread + credit + Sahm + EBP
+1,0.0002083498775911345,0.0,79,Probit: spread + credit + Sahm + EBP
+2,0.013799851307313024,0.02531645569620253,79,Probit: spread + credit + Sahm + EBP
+3,0.18848688187927187,0.22784810126582278,79,Probit: spread + credit + Sahm + EBP
+4,0.694152134348276,0.2911392405063291,79,Probit: spread + credit + Sahm + EBP
+0,0.00016410148094667235,0.0,79,Logit: spread + credit + Sahm + EBP
+1,0.0017165193413631,0.0,79,Logit: spread + credit + Sahm + EBP
+2,0.019353864744311774,0.012658227848101266,79,Logit: spread + credit + Sahm + EBP
+3,0.18287681912808953,0.24050632911392406,79,Logit: spread + credit + Sahm + EBP
+4,0.7028344598396444,0.2911392405063291,79,Logit: spread + credit + Sahm + EBP
+0,0.003628091809068956,0.0,79,Random forest: spread + credit + Sahm + EBP
+1,0.01591261446161157,0.0,79,Random forest: spread + credit + Sahm + EBP
+2,0.06592683532961478,0.0379746835443038,79,Random forest: spread + credit + Sahm + EBP
+3,0.2742026750040932,0.24050632911392406,79,Random forest: spread + credit + Sahm + EBP
+4,0.6912718713229299,0.26582278481012656,79,Random forest: spread + credit + Sahm + EBP
+0,0.003155177591565326,0.0,79,Gradient boosting: spread + credit + Sahm + EBP
+1,0.005515654466613598,0.0,79,Gradient boosting: spread + credit + Sahm + EBP
+2,0.021178917593344632,0.02531645569620253,79,Gradient boosting: spread + credit + Sahm + EBP
+3,0.16573320396944438,0.34177215189873417,79,Gradient boosting: spread + credit + Sahm + EBP
+4,0.8199632882135558,0.17721518987341772,79,Gradient boosting: spread + credit + Sahm + EBP
